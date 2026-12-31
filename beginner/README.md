@@ -95,7 +95,7 @@ Run the executable:
 ## Progress Tracking
 
 - [x] 01 - Calculator
-- [ ] 02 - Number Guessing Game
+- [x] 02 - Number Guessing Game
 - [ ] 03 - Unit Converter
 - [ ] 04 - Grade Manager
 - [ ] 05 - Rock Paper Scissors
